@@ -14,6 +14,7 @@ Motives to use Typewriter.NET:
 - Unlike vim: don't need to customization at start
 - Unlike vim: show full palette hex number color
 - Unlike vim: miniMap
+- Unlike vim: don't need to switch ru layout
 
 Motives to never use Typewriter.NET:
 - Works only on Windows
