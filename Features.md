@@ -62,8 +62,9 @@
 - Multirenaming - select several files in FileTree and press Ctrl+R (as single file renaming)
 - Fullscreen mode on maximize (need fullScreenOnMaximized="true" in config, Ctrl+Enter - back to normal mode)
 - Stripped-down implementation of path autocomplite in command dialog (Tab/Ctrl+Enter)
-- minimal snippets support (learn more in buildin help and in menu items)
-- minimal ctags support (learn more in buildin help and in command list)
+- Autocomplete for path and syntax/encodes in command dialog after {s:/{e:
+- Minimal snippets support (learn more in buildin help and in menu items)
+- Minimal ctags support (learn more in buildin help and in command list)
 - enum - command to write digits sequence, i.e. 1 2 3 4, to enumerate lists (see more in help)
 - vi-mode: minimal support (learn more in buildin help by F1 and Shift+F1)
 - vi-mode: jump in place in (press Space, symbol in place, than showing symbols)
