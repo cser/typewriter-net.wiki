@@ -3,26 +3,36 @@
 - [Features](https://github.com/cser/typewriter-net/wiki/Features)
 - [Readme](https://github.com/cser/typewriter-net/blob/master/README.md)
 
-This is the minimalist plain text editor without any additional functionality.
-It is not extensible editor and has no documentation, but:
-- It can highlight syntax by files from Kate editor - you can write your own syntax file without restarting the editor
-- It has multiple carets (multiple cursors) with multiple selections, and so it's not fully poor
-We used it in ours project for our DSL editing. Now I use it for logs analizing with scripts and as main editor for Unity3d/C# (I just hate to wait project reloading in Visual Studio)
-- It has vi mode (minimal but possible to use)
+It was a try to construct editor with only critical vim/sublime functional, to don't spend time to its customization, just to easy write text, i.e. - typewriter
 
-Why is not Kate?
-- It has no multiple cursors (yes, instead it has vim emulation, but vim emulation is not vim)
-- It's installer is not so lightweight as you would like
+Motives to use Typewriter.NET:
+- Unlike Sublime: vi-mode little more correct
+- Unlike Sublime: vi-mode can be used in File tree
+- Unlike Sublime: more simple build commands
+- Unlike Sublime: more simple custom syntax highlighting (to read your application log in colors, for example)
+- Unlike vim: don't need special commands to reload settings after edit
+- Unlike vim: don't need to customization at start
+- Unlike vim: show full palette hex number color
+- Unlike vim: miniMap
 
-Why is not Sublime Text?
-Yes, this editor is miserable, slow, not fully stable, not extensible parody for Sublime Text. It has no autocomplete, snippets, folding and keys customizing(!), but:
-- it requires less time to customize external tools running from editor
-- it requires less time to make highlighting for you own syntax
-It makes Typewriter.NET more simple for some cases
+Motives to never use Typewriter.NET:
+- Works only on Windows
+- Only monospace fonts supports, so hieroglyphs don't shows correctly
+- No folding
+- Slower text rendering that in Notepad++
+- Keymap hardcoded except some functional keys
+- No plugin system
+- Only errors list with navigation exists, missing errors hightlighting in code
+- Missing non-freeze errors checking (only without output to errors list)
+- Snippets format is primitive and uncompatible
+- Only primitive navigation with ctags for not C#
+- Last commands storage in command dialog and switching by Up/Down or Ctrl+P/Ctrl+N
+- C#: No debugger
+- C#: Slow based on OmniSharp-server autocomplete/navigation/renaming
 
 ![](https://raw.githubusercontent.com/cser/typewriter-net/master/TypewriterNET/previews/preview_2.png)
 
-## Config parameters and actions
+## Config parameters
 Editor uses 3 level of config:
 - factory settings
 - global config and syntax/scheme files
