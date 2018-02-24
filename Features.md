@@ -74,3 +74,4 @@
 - Unity3d: rename and move files with his *.meta pair in File tree
 - Unity3d: command -line= parameter to setup Unity3d to open file on error line (other parameters see in help)
 - Unity3d: Pasting in output - for stack traces (Ctrl + Shift + V)
+- running shell command after file saving (search afterSaveCommand in help)
