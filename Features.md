@@ -62,11 +62,14 @@
 - Multirenaming - select several files in FileTree and press Ctrl+R (as single file renaming)
 - Fullscreen mode on maximize (need fullScreenOnMaximized="true" in config, Ctrl+Enter - back to normal mode)
 - Stripped-down implementation of path autocomplite in command dialog (Tab/Ctrl+Enter)
-- Pasting in output - for stack traces (Ctrl + Shift + V)
 - minimal snippets support (learn more in buildin help and in menu items)
 - minimal ctags support (learn more in buildin help and in command list)
+- enum - command to write digits sequence, i.e. 1 2 3 4, to enumerate lists (see more in help)
 - vi-mode: minimal support (learn more in buildin help by F1 and Shift+F1)
 - vi-mode: jump in place in (press Space, symbol in place, than showing symbols)
 - vi-mode: multicursor edititng works too
 - vi-mode: Ctrl+F - switch to normal mode in find/command dialogs
 - vi-mode: correct ru keyboard layout working, allow customization to another layout
+- Unity3d: rename and move files with his *.meta pair in File tree
+- Unity3d: command -line= parameter to setup Unity3d to open file on error line (other parameters see in help)
+- Unity3d: Pasting in output - for stack traces (Ctrl + Shift + V)
