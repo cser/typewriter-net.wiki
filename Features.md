@@ -64,8 +64,9 @@
 - Stripped-down implementation of path autocomplite in command dialog (Tab/Ctrl+Enter)
 - Pasting in output - for stack traces (Ctrl + Shift + V)
 - minimal vi-mode support (learn more in buildin help by F1 and Shift+F1)
-- jump in place in vi-mode (press Space, symbol in place, than showing symbols)
 - minimal snippets support (learn more in buildin help and in menu items)
 - minimal ctags support (learn more in buildin help and in command list)
-
-Build instructions see in [Main page README](https://github.com/cser/typewriter-net) in SOURCE CODE
+- vi-mode: jump in place in (press Space, symbol in place, than showing symbols)
+- vi-mode: multicursor edititng works too
+- vi-mode: Ctrl+F - switch to normal mode in find/command dialogs
+- vi-mode: correct ru keyboard layout working, allow customization to another layout
