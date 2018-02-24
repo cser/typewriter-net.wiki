@@ -1,6 +1,7 @@
 # Typewriter.NET
 
 - [Features](https://github.com/cser/typewriter-net/wiki/Features)
+- [Readme](https://github.com/cser/typewriter-net/blob/master/README.md)
 
 This is the minimalist plain text editor without any additional functionality.
 It is not extensible editor and has no documentation, but:
