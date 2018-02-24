@@ -1,5 +1,3 @@
-# Features
-
 - Multiple cursors/selections (next selection: Ctrl + D, select all matches: Ctrl + Shift + D, select all matches with regex or ignoring case: Ctrl + Shift + D from FindDialog)
 
 ![](https://raw.githubusercontent.com/cser/typewriter-net/master/TypewriterNET/previews/preview_1.png)
