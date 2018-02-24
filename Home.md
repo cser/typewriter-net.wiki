@@ -1,5 +1,7 @@
 # Typewriter.NET
 
+- [Features](https://github.com/cser/typewriter-net/wiki/Features)
+
 This is the minimalist plain text editor without any additional functionality.
 It is not extensible editor and has no documentation, but:
 - It can highlight syntax by files from Kate editor - you can write your own syntax file without restarting the editor
