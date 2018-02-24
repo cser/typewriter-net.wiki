@@ -1,7 +1,7 @@
 # Typewriter.NET
 
 - [Features](https://github.com/cser/typewriter-net/wiki/Features)
-- [Readme](https://github.com/cser/typewriter-net/blob/master/README.md)
+- [Readme](https://github.com/cser/typewriter-net/blob/master/README.md) (credits, biuld instructions)
 
 It was a try to construct editor with only critical vim/sublime functional, to don't spend time to its customization, just to easy write text, i.e. - typewriter
 
@@ -45,5 +45,3 @@ For your own syntax creation or edit read [Kate syntax file description](http://
 All accessible commands with shotcuts are presended in editor menu (Note that it is depended on current text box with cursor)
 
 If you need special shortcut (for you project) with his own window size, currend directory and etc., use command line option in shortcut: -temp <my_special_name>
-
-Build instructions see in [Main page README](https://github.com/cser/typewriter-net) in SOURCE CODE
