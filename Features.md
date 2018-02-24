@@ -1,4 +1,4 @@
-All this features must be described in help or menu, but without images and not explicit.
+All this features must be described in help (F1) or menu (Ctrl+Shift+P), but without images and not explicit
 
 - Multiple cursors/selections (next selection: Ctrl + D, select all matches: Ctrl + Shift + D, select all matches with regex or ignoring case: Ctrl + Shift + D from FindDialog)
 
