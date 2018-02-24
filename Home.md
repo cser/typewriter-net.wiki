@@ -45,3 +45,5 @@ For your own syntax creation or edit read [Kate syntax file description](http://
 All accessible commands with shotcuts are presended in editor menu (Note that it is depended on current text box with cursor)
 
 If you need special shortcut (for you project) with his own window size, currend directory and etc., use command line option in shortcut: -temp <my_special_name>
+
+Build instructions see in [Main page README](https://github.com/cser/typewriter-net) in SOURCE CODE
