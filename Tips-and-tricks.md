@@ -32,6 +32,6 @@
 - How to XXX:
   - Search in current top menu (Ctrl+Shift+P)
   - Text search in help/vi-mode help (F1/Shift+F1)
-  - Search in this wiki/README
-  - Search in code
-  - Write issue (Ctrl+Shift+P, '?\Visit issues page to report a bug…')
+  - Search in ? submenu
+  - Search in this wiki/REAMDE
+  - Post question in issues
