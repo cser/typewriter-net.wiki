@@ -86,6 +86,7 @@ All this features must be described in help (F1) or menu (Ctrl+Shift+P), but wit
   - `[cr]` - enter emulation
 
 - You can show colored diff from command dialog (if it accessible global)
+
   `!{s:diff}git diff %f%`
   - `{s:diff}` - use "diff" syntax instead console shellRegex highlighting
   - `%f%` - current file path
