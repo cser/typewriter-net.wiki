@@ -11,7 +11,7 @@
   - `{s:diff}` - use "diff" syntax instead console shellRegex highlighting
   - `%f%` - current file path
 
-- You can separate tabs/spaces styles by file filter:
+- How to use different indentation styles for different languages:
   ```
   <item name="spacesInsteadTabs" value="false"/><-- use tabs for all unfiltered -->
   <item name="spacesInsteadTabs:*.py" value="true"/><-- use spaces for python -->
