@@ -90,3 +90,7 @@ All this features must be described in help (F1) or menu (Ctrl+Shift+P), but wit
   `!{s:diff}git diff %f%`
   - `{s:diff}` - use "diff" syntax instead console shellRegex highlighting
   - `%f%` - current file path
+
+- You can separate tabs/spaces styles by file filter:
+  `<item name="spacesInsteadTabs" value="false"/><-- use tabs for all unfiltered -->
+  <item name="spacesInsteadTabs:*.py" value="true"/><-- use spaces for python -->`
