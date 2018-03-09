@@ -1,11 +1,11 @@
-- If you need to add `python` command (for open python REPL) paste this in config:
+- How to make "python" shortcut for REPL:
 
   `<item name="command" value="python|[C-:]replb {s:python;e:utf-8;i:>>>}python -i[cr]"/>`
   - `|` - divider between command and key sequence
   - `[C-:]` - shortcut emulation to open command dialog
   - `[cr]` - enter emulation
 
-- You can show colored diff from command dialog (if it accessible global)
+- How to show colored diff:
 
   `!{s:diff}git diff %f%`
   - `{s:diff}` - use "diff" syntax instead console shellRegex highlighting
