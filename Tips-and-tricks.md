@@ -24,3 +24,14 @@
   ```
   <item name="f8Command" value='!!"C:\Program Files\Git\bin\sh.exe" --login -i'/>
   ```
+- How to calculate expression by Tab key after '=' (Ctrl+Shift+P, 'Preferences\Edit snippet file…'):
+  ```
+  snippet = action:
+	[C-:]<echo =&set /a "%s%"[cr][C-[]kJxA
+  ```
+- How to XXX:
+  - Search in current top menu (Ctrl+Shift+P)
+  - Text search in help/vi-mode help (F1/Shift+F1)
+  - Search in this wiki/README
+  - Search in source code
+  - Write issue (Ctrl+Shift+P, '?\Visit issues page to report a bug…')
