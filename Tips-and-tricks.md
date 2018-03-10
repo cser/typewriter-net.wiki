@@ -29,7 +29,7 @@
 - How to calculate expression by Tab key after '=' (Ctrl+Shift+P, 'Preferences\Edit snippet file…'):
   ```
   snippet = action:
-	[C-:]<echo =&set /a "%s%"[cr][C-[]kJxA
+	[C-:]<echo =&set /a "%s%"[cr][C-[]kJA
   ```
 - How to XXX:
   - Search in current top menu (Ctrl+Shift+P)
