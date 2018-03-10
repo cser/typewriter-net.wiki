@@ -1,7 +1,8 @@
 # Typewriter.NET
 
-- [Features](https://github.com/cser/typewriter-net/wiki/Features)
 - [README](https://github.com/cser/typewriter-net/blob/master/README.md) - credits, biuld instructions
+- [Features](https://github.com/cser/typewriter-net/wiki/Features)
+- [Tips and tricks](https://github.com/cser/typewriter-net/wiki/Tips-and-tricks)
 
 It was a try to construct editor with only critical vim/sublime functional, to don't spend time to its customization, just to easy write text, i.e. - typewriter
 
