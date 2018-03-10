@@ -4,6 +4,8 @@
   ```
 - How to show colored changes of current file: `!{s:diff}git diff %f%`
 
+- Who touched this line last: `!git blame %f% -L %l%,%l%`
+
 - How to show current file path: `!!!echo %f%`
 
 - How work with MSBuild *.proj files like with xml:
