@@ -28,7 +28,6 @@ Motives to never use Typewriter.NET:
 - Missing non-freeze errors checking (only without output to errors list)
 - Snippets format is primitive and uncompatible
 - Only primitive navigation with ctags for not C#
-- Last commands storage in command dialog and switching by Up/Down or Ctrl+P/Ctrl+N
 - C#: No debugger
 - C#: Slow based on OmniSharp-server autocomplete/navigation/renaming
 
